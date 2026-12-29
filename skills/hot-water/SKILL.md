@@ -42,6 +42,7 @@ Water in a pale tub is only **slightly** green-blue: take out red at 0.62 per me
 **Then it foamed but did not boil.** The bubbles were part of a picture and lay flat, and the drops were too few and too fine to see from a chair. Bubbles and splashes are now real shapes that stand on the moving water.
 
 **The froth on a phone was made of little squares, in one flat grey.** Sharper bubbles made it worse, because the fault was not in the water at all: the step that joins several pictures into one glued old froth to new. When a pattern lines up with the screen and not with the thing, look at how the picture is put together. Then the froth got a body: cooler where it is thin, white where it is heaped, grey in the hollows, darker inside each bubble ring.
+One line of that repair did nothing at first: a value changed outside a shader function is left out, with no more than a warning in the console. The picture looked a little better, so it passed. Read the console after every change to a shader, and turn a repair off once to see that it does something.
 
 ## Adapting to your tool
 - **three.js / WebGL / WebGPU** (the reference build): one mesh of 5 cm squares moved in the vertex stage, a node material that follows the look into a box, instanced drops and steam cards.
