@@ -1,6 +1,6 @@
 # 3D world skills for Claude
 
-42 skills that teach Claude how to build realistic 3D worlds: land, sky and light, water, trees, buildings, rooms, film shots, speed, and how to check the result. They were learned the hard way, building walkable, filmable worlds in a real-time engine, and are written so they work with **any** 3D tool: three.js or Babylon, Blender, a custom C++ engine (OpenGL, Vulkan, DirectX), Unreal, Unity or Godot.
+59 skills that teach Claude how to build realistic 3D worlds: land, sky and light, water, trees, buildings, rooms, film shots, speed, and how to check the result. They were learned the hard way, building walkable, filmable worlds in a real-time engine, and are written so they work with **any** 3D tool: three.js or Babylon, Blender, a custom C++ engine (OpenGL, Vulkan, DirectX), Unreal, Unity or Godot.
 
 Each skill is one folder with a `SKILL.md`: when to use it, the steps, the numbers that work, the mistakes already made, how to adapt it to your tool, and how to check it.
 
@@ -28,17 +28,20 @@ Claude picks a skill by its description, so you do not have to name it. Copy `ST
 |---|---|
 | The whole order | new-world (with `scene-spec-template.md`) |
 | Surfaces | surface-textures, normal-mapping, roughness, procedural-noise, fabric-leather-wood, weathering, subsurface-scattering |
-| Water | water, flow-mapping, planar-reflection, water-caustics |
-| Nature | fills-in-as-you-walk, growing-trees, trees-at-a-distance, boulders, leaves-and-wind, ground-cover, terrain-and-erosion, mountain-resort, real-mountains, snow |
+| Water | water, swimming-pools, flow-mapping, planar-reflection, water-caustics |
+| Nature | fills-in-as-you-walk, growing-trees, trees-at-a-distance, palms, hedges-and-planting, lawns, boulders, leaves-and-wind, ground-cover, terrain-and-erosion, mountain-resort, real-mountains, snow |
+| Town | city-buildings, streets-and-parking, realistic-cars, stone-paving, storefront-glass, coloured-facade-light, city-distance-and-haze, outdoor-furniture |
 | Building | building-kit, stone-and-timber, modern-interiors, mid-century-modern, tufted-leather, fur-rugs, boats-and-vehicles, seeded-randomness |
 | Light | sky-and-light, soft-shadows, volumetric-mist, fresnel-rim-light, baked-light, ambient-occlusion, lamps-and-reflections |
 | Film | film-look, movie-shots, fire-smoke-effects |
-| Finishing | speed-and-loading, check-the-work (with ready checking tools) |
+| Finishing | speed-and-loading, check-the-work (with ready checking tools), steady-video, render-on-a-desktop-gpu |
+| Ready tools and assets | blender-kit (working Python), asset-library, licensed-models |
 
 **Ten realism layers belong in every world from the first minute:** procedural noise, normal mapping, roughness, ambient occlusion, soft directional shadows, subsurface scattering, planar reflection, water caustics, Fresnel rim light and volumetric mist. Give each a strength you can turn per scene (1 as tuned, 0 off), so a new scene starts with all of them on.
 
 ## What is and is not here
 - **Here:** techniques, numbers, traps and fixes, plus notes on how to do each one in three.js, Blender, custom C++ and the big game engines. `check-the-work/tools` has working checking tools for three.js web scenes and a Blender render script.
+- `blender-kit/tools` has working Blender Python: tree grower, planting, palms, car paint and glass, lawn, paving, pool water, haze, furniture, fire pit and a video steadier.
 - **Not here:** an engine, assets or textures. Bring your own. Where a skill says "your asset library", any source works, including free CC0 libraries.
 - The numbers came from one real-time engine working in metres and centimetres. Treat them as a strong starting point and tune them to your scale and renderer.
 

@@ -26,15 +26,17 @@ Do them in this order. Each needs the one before. Do not start on small things w
 | 2 | Shape the land | From eye height two ridges stand behind each other, and no mountain fills the sky | terrain-and-erosion, real-mountains, mountain-resort |
 | 3 | Sky, hour, exposure, colour balance, haze | A grey copy of the picture still shows near, middle and far | sky-and-light, volumetric-mist, soft-shadows |
 | 4 | Ground: scans, grass, stones, plants | No bare patch larger than a room where a camera goes | ground-cover, fills-in-as-you-walk, boulders, surface-textures |
-| 5 | Trees | The wood is dark inside and bright on top; no naked trunks | growing-trees, trees-at-a-distance, leaves-and-wind |
-| 6 | Water | It mirrors more than the sky, and has a wet edge | water, planar-reflection, water-caustics, flow-mapping |
+| 5 | Trees and planting | The wood is dark inside and bright on top; no naked trunks; no bare soil in a garden | growing-trees, trees-at-a-distance, leaves-and-wind, palms, hedges-and-planting |
+| 6 | Water | It mirrors more than the sky, and has a wet edge | water, swimming-pools, planar-reflection, water-caustics, flow-mapping |
 | 7 | Buildings: reuse a finished one, or build a new one from single stones and boards | It stands flat, a door is 2 m high, nobody can walk or fly through it | building-kit, stone-and-timber, seeded-randomness, weathering |
+| 7b | A town round it, if there is one | Covered with your thumb, the main subject is not missed: the rest still looks like a place | city-buildings, streets-and-parking, realistic-cars, lawns, stone-paving, storefront-glass, coloured-facade-light, outdoor-furniture, city-distance-and-haze |
 | 8 | Rooms, if you can go in | Furnished, lit by its own lamps and fire. Bake the light last: the largest step in realism indoors | modern-interiors, mid-century-modern, tufted-leather, fur-rugs, fabric-leather-wood, baked-light, lamps-and-reflections |
 | 9 | Weather and effects | | snow, fire-smoke-effects |
 | 10 | Named camera spots, then the scene | Your shot checker finds nothing, and you looked at every shot | movie-shots, film-look, fresnel-rim-light |
-| 11 | Speed, checks, publish | Everything under "Before publishing" in check-the-work | speed-and-loading, check-the-work |
+| 11 | Speed, checks, publish | Everything under "Before publishing" in check-the-work | speed-and-loading, check-the-work, steady-video, render-on-a-desktop-gpu |
+| 12 | Keep what is good | Every new asset is in the library with its licence | asset-library, licensed-models |
 
-The other layers (normal-mapping, roughness, procedural-noise, ambient-occlusion, subsurface-scattering) belong in every material from the start. Open those skills to make a new material or when that layer looks wrong. Vehicles: boats-and-vehicles.
+The other layers (normal-mapping, roughness, procedural-noise, ambient-occlusion, subsurface-scattering) belong in every material from the start. Open those skills to make a new material or when that layer looks wrong. Vehicles: realistic-cars, boats-and-vehicles. In Blender start from the working tools in blender-kit.
 
 ## Ideas that made the difference
 1. **Light before detail.** Most of what looked "fake" was missing shade, not missing detail. Before adding anything ask: is it dark where light cannot reach?
@@ -47,6 +49,10 @@ The other layers (normal-mapping, roughness, procedural-noise, ambient-occlusion
 8. **What is solid is solid for everyone.** Walking and flying use the same collision bodies.
 9. **Look for the cause.** What looked like badly shaped rocks was badly shaped land. Fix the cause in the engine or the skill, never in one scene's file, so every scene gets it.
 10. **Fallbacks are what people see.** Many people watch on a phone, upright, often on the lightest quality setting. Look at that one first.
+
+11. **The edge between two things is where it looks real.** Hedge between wall and lawn, kerb between road and grass, wheel stop, mulch ring, cut edge. Add edges before adding objects.
+12. **Do not model what everybody knows.** Cars, bicycles, hands: take a licensed model and spend the time on light, material and mix.
+13. **Judge at the final size and in motion.** Small stills make good models look bad and hide flicker completely.
 
 ## Decide your rules up front
 Write your project's taste rules where every helper can see them (a project CLAUDE.md works well), for example:
@@ -64,7 +70,7 @@ Write your project's taste rules where every helper can see them (a project CLAU
 
 ## Things the reference build had not solved yet
 Plan time for these if you need them; the skills say little about them.
-- Towers and city streets.
+- Main towers seen close up. (Streets and the town round them: city-buildings, streets-and-parking.)
 - Life under water: light shafts, fish, drifting particles.
 - A crater, glowing lava and a tall smoke column.
 - Dunes, sea waves, rain.
