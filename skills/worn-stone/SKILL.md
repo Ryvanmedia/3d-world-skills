@@ -27,11 +27,19 @@ What wears in what order: corners go first (a nick, not a round), then the edge 
 
 About a third of long top slabs have cracked right through: two outlines with a crooked line between them, one 8 mm lower. Throw away splinters: anything whose middle is closer to its edge than a seventh of a stone.
 
+## Facing a bridge or an arched wall
+1. Dark earth first, a few centimetres behind the stones, over the whole face. Nobody may look through a joint.
+2. The ring round the arch: long stones on edge, 17 to 33 cm thick, no two alike, standing out 1 to 6 cm further than the wall.
+3. The wall between: the same builder with one more step, a function that gets every outline and gives back the part that may stay. Each stone near an arch is cut along the ring where it comes closest to it, and the top row along the slope of the road.
+4. The underside: the same stones laid round the arch, a little lower or higher each.
+5. Rain leaves dark runs that start under the edge and fade out about 4 m down. Colour differs by a third from stone to stone.
+Walls lie in **beds**: flat stones in rough rows, about twice as wide as high, and one in seven has taken the place of its neighbour. Cells without beds look like crazy paving standing upright.
+
 ## The surface
 1. **Cracks in patches.** One crack picture lies on twice, at two sizes, and only where a slow noise says the stone was weak. Whole stretches have none. A crack is dark **and** has a slope to each side.
 2. **Grey first.** Old stone loses 45% of its colour and goes dark where water lingers.
 3. **Lichen**: pale round crusts, now and then an orange one, on what sees the sky.
-4. **Moss from the joints inward.** It starts at the foot of each stone, creeps over the edge, goes further in shade and on what lies flat, and never reaches the middle where people walk. Store on every corner how close to the foot it is; the material reads that.
+4. **Moss on a few stones only.** Roll the dice per stone: 28% have any on a road, 9% on a wall, 30% just above water. Six in ten of those have a little, four are covered. Store that share on the corners of the stone. It starts at the foot of each stone, creeps over the edge, goes further in shade and on what lies flat, and never reaches the middle where people walk. Store on every corner how close to the foot it is; the material reads that.
 5. **Between the stones**: dark earth, grit and moss, 2.6 cm below the crowns. Never pale mortar.
 
 Moss runs from (0.026, 0.032, 0.012) to (0.1, 0.108, 0.04) in linear colour. Brighter is paint.
@@ -44,7 +52,11 @@ Moss runs from (0.026, 0.032, 0.012) to (0.1, 0.108, 0.04) in linear colour. Bri
 ## Biggest problem found, and the fix
 **The bridge and the paths were pictures of stone.** From two steps away the road was one flat photograph of cobbles, and the path was made of eight-sided tiles of one height. No surface could save that. Now every stone you can walk up to is a real one.
 **Then nothing was aged at all**, and nothing said so: a material whose picture was already loaded was finished before it knew that it stood outdoors. If an effect does not show, first ask whether it is on.
-Third: **the moss was a bright even green** and looked sprayed on. Darker, later, with softer ends.
+Third: **the moss was a bright even green** on every stone and looked sprayed on. Darker, with softer ends, and most stones have none.
+**The outside of the bridge stayed a photograph** when everything you walk on was already real. The far side of a thing is seen as often as the near one: walk round it before you call it done.
+
+## What it costs
+A 128 m bridge with both faces and eleven arches: 300,000 triangles for a phone, 1.27 million for a computer. Save on the walls nobody stands in front of: larger stones, no finest edge.
 
 ## Adapting to your tool
 - **three.js / WebGL / WebGPU** (the reference build): stones built once on the CPU and merged per material, with "closeness to the foot" as a vertex attribute; cracks, lichen and moss in a node material.
