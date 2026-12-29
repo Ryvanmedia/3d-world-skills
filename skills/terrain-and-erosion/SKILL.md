@@ -44,6 +44,7 @@ Flat ground gets soil, steep ground gets rock (set both in the scene description
 - Heights and collisions must come from the same ground-height function. Two sources mean sinking feet.
 - A peak half as wide as it is far away fills the sky like a grey wall and shades everything. Seen from the middle its top should stand 20 to 30 degrees up. Build a check command that tells you.
 - Put the building on a pad before placing it, or a corner hangs in the air.
+- **Level the pads of houses last, after the roads.** A road levels the land beside it too, and its bank can come up through a floor. Write a test that walks every ground floor and fails if soil stands above it, and look at every room from inside after changing any land.
 - A river crossing a pad: the pad wins and the river stops. Move one.
 - Change the shared erosion code and every world's mountains change.
 

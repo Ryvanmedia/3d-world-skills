@@ -31,6 +31,8 @@ Fly 40 m through every new wood and count the shaders built on the way: it must 
 - Trees far off are pictures (impostors), one draw per kind.
 - Leave out parts smaller than a dot and a half: door knobs across the lake. Never in films.
 - Questions like "how far is the nearest path" get a search limit, so they stop looking early. The ground asks them thousands of times.
+- **Leave out what stands behind the walls of a house.** From outside you see a room only through its windows, and the next room only through the door between. Give the engine the rooms, walls and openings, and let it work that out. Never indoors, on the doorstep or in films.
+- The sun looks in by the same windows: furniture it cannot reach throws no shadow, so it stays out of the shadow picture too.
 - Shadows are drawn only when something moved.
 - Lower the inner picture size when a device is slow (dynamic resolution); smoothing hides it.
 - A drone camera sees far: small things thin out with height.
@@ -55,7 +57,9 @@ A renderer's own counters can reset in the middle of a picture (three.js `render
 
 ## Biggest problem found, and the fix
 **A small pool cost as much as the lake.** Its mirror draws the whole world a second time, also when it is a strip on the horizon. Beyond 40 m (22 on phones) it is now drawn again only every eighth picture, and the lake does not mirror the pool at all. Measured with a frame counter in the light mode: 3.0 million triangles and 348 draw calls standing at the pool, against 4.3 million and 1,654 for the house from the lake.
-Not solved: that house view is still the heaviest, mostly because of its 1,654 draw calls.
+**Seen from the lawn, the kitchen and every bedroom were drawn behind solid walls.** Leaving them out took a fifth off the draw calls and an eighth off the triangles, and drawing the shadows takes 14 to 18% less time. Counting windows alone brought almost nothing, because the front is mostly glass; the inner walls made the difference.
+**The first version hid 306 things for good**, window glass among them: a test gave "nothing" where "no" was needed. The before and after pictures were the same, because both had the fault. Compare with the published version, not only with your own switch turned off, and count what is hidden without anyone knowing why.
+Not solved: the house view is still the heaviest of all.
 
 ## Adapting to your tool
 - **three.js / WebGL / WebGPU** (the reference build): progressive loading, shared materials and uniforms, InstancedMesh, LOD objects and billboard impostors; `renderer.compile` or an off-screen draw for warm-up.

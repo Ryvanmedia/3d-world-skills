@@ -5,7 +5,7 @@ description: How to pave plazas, terraces and lobbies so stone looks laid by peo
 
 # Stone paving
 
-*Large honed slabs outdoors, seen from 1.7 m to 150 m. For rough stone and walls see stone-and-timber.*
+*Large honed slabs outdoors, seen from 1.7 m to 150 m. For walls see stone-and-timber; for old, cracked and mossy stone see worn-stone.*
 
 ## Steps
 1. **Pick a real size and bond.** 120 × 60 cm in running bond is the safe modern choice. 90 × 90 stacked, 60 × 40 in thirds, or random lengths in courses of one width also exist. Do not mix.

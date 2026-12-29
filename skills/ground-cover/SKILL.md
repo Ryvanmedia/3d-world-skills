@@ -16,6 +16,14 @@ Bare ground is the first thing that gives a world away. It needs four sizes at o
 - Thinner on stones, under leaves and in bare patches from noise.
 - From a drone it thins out, because nobody sees blades from 30 m up.
 
+## The turf under the grass
+Tufts end at 36 m, and between them you see the ground. So the ground itself has to be grass:
+1. **A picture of 11,000 blades** lying every way over each other, 1.3 m wide, drawn in code. Blades laid later lie higher and are lighter; between them it is dark. Green, yellow-green and straw grow in lots.
+2. **Laid askew to the land**, one repeat every 1.75 m. The clumps below hide the repeat.
+3. **From afar a picture of blades is one flat green.** So clumps at 40 cm, 2 m and 9 m are laid over it, and hollows stay green while humps go to straw. Far off read a blurred copy, or the tile shows as a weave from a drone.
+4. **Tussocks**: the ground rolls a little at the length of a stride. A low sun finds every one.
+5. **Bare spots** where soil and old straw look through. Gravel away from water is brown and full of soil, never clean and grey.
+
 ## Litter (the litter layer)
 Pebbles 0.8 to 5 cm, mostly small, where the ground is stony. Fallen leaves 3 to 7.5 cm, curled, thick under trees that have turned. A few leaves blow onto the terrace, mostly along its edges. Small touches like that sell the place.
 

@@ -17,9 +17,6 @@ Two kinds. In a world, fire burns all the time. In a shot, an effect happens at 
 
 Good first pieces to build and reuse: campfire, fireplace.
 
-### A fire pit close up, offline
-`blender-kit/tools/fire_pit.py`, without a fluid simulation: a cast ring (radius 1.05 m, opening 0.52, 0.44 high) lined with dark steel; 260 lava rocks; seven split logs leaning together that char toward the middle, with glowing cracks; and a **volume** shaped by warped noise inside a tapering envelope 1.05 m high, orange to yellow, emission 40. It throws no shadow, and a warm lamp of 160 W stands in it. By day it is pale: let the logs and embers do the work.
-
 ## In a shot (timed effects)
 laser, explosion, beam, fire, smoke, flame, lightning. List them under the shot's events with the second, and where they start and end. See movie-shots.
 

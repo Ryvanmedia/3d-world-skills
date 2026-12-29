@@ -1,11 +1,11 @@
 ---
 name: swimming-pools
-description: How to make a swimming pool or hot tub look real by day and dusk - calm reflective water, mosaic floor with moving light, underwater lamps, coping and waterline - in any 3D tool, including a version that loops for video. Use for any pool, spa, fountain basin or hotel deck, and whenever pool water looks like blue plastic, a mirror, a rough sea or an empty hole.
+description: How to make a swimming pool look real by day and dusk - calm reflective water, mosaic floor with moving light, underwater lamps, coping and waterline - in any 3D tool, including a version that loops for video. Use for any pool, plunge pool, fountain basin or hotel deck, and whenever pool water looks like blue plastic, a mirror, a rough sea or an empty hole.
 ---
 
 # Swimming pools
 
-*Tuned over several rounds on one pool by day. For lakes and sea see water; for the light net alone see water-caustics.*
+*Tuned over several rounds on one pool by day. For lakes and sea see water; for bubbling or steaming tubs see hot-water; for the light net alone see water-caustics.*
 
 ## Steps
 1. **A real basin.** 1.2 to 1.5 m deep, with walls, steps and a floor. Water colour comes from the tiles and the depth, not from blue paint in the water.

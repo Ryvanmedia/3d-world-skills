@@ -16,8 +16,8 @@ Do not rebuild what is here. Copy `tools/` into your project, import what you ne
 | `grow_tree.py` | trees, hedges, mounds, grasses, groundcover as plain numbers; needs only numpy and scipy, so it works outside Blender too | growing-trees, hedges-and-planting |
 | `plants.py` | the same as Blender objects with bark, leaf and petal materials | growing-trees |
 | `palms.py` | coconut and royal palms, every leaflet folded | palms |
-| `materials.py` | car paint, car glass, lawn, limestone, pool water, mosaic, pool light, shop glass, haze | realistic-cars, lawns, stone-paving, swimming-pools, storefront-glass, city-distance-and-haze |
-| `furniture.py` | umbrella, sun lounger, cushions, fabric, piping, wrinkles | outdoor-furniture |
+| `materials.py` | car paint, car glass, lawn, limestone, pool water, mosaic, pool light, shop glass, haze | realistic-cars, lawns, stone-paving, swimming-pools, windows, city-distance-and-haze |
+| `furniture.py` | umbrella, sun lounger, cushions, fabric, piping, wrinkles | outdoor-living |
 | `fire_pit.py` | ring, lava rock, logs, flame | fire-smoke-effects |
 | `steady_video.py` | flicker score and flicker removal for a rendered fly-through | steady-video |
 | `demo.py` | one small scene with all of it | |
