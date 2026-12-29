@@ -11,6 +11,8 @@ A body like this is drawn as shipbuilders do: a few long lines from back to fron
 
 A scene file can ask for one in a line, for example `{"type": "jetski", "at": [x, z], "turn": 6, "tie": [-122, 72, 118]}` in centimetres. It floats by itself and is grey; a tint gives another colour. "tie" is where the mooring line is made fast, seen from the jet ski.
 
+For cars in a street or car park see realistic-cars: there a licensed base model beats a lofted one.
+
 ## Steps
 1. **Real measurements first.** Length, width, height, seat height. Look them up, do not guess. A full-size touring jet ski: 3.45 × 1.25 × 1.14 m.
 2. **The lines**: keel, chine, bumper low and high, deck, well, hood, crown. For each: half width and height at ten places.
