@@ -1,6 +1,6 @@
 ---
 name: lamps-and-reflections
-description: How to light houses with many lamps without slowing down, and how to make polished floors, tables, glass and metal mirror their room, in any 3D tool or engine. Use for any interior or night scene, lit windows, lanterns, neon, hidden light strips, fireplaces, or whenever shiny things look black, dull or mirror the wrong place.
+description: How to light houses with many lamps without slowing down, and how to make polished floors, tables, glass and metal mirror their room, in any 3D tool or engine. Use for any interior or night scene, lanterns, neon, hidden light strips, fireplaces, or whenever shiny things look black, dull or mirror the wrong place.
 ---
 
 # Lamps and reflections
@@ -23,10 +23,7 @@ A graphics card cannot light every surface with 100 lamps. A few real lights are
 A path-traced still does real reflections by itself.
 
 ## Glass
-Window glass is a mirror at 10% strength, drawn on one pass, and marked as see-through so what is behind it does not smear (film-look). Bottles and drinking glasses use tinted glass at 22%.
-
-## Windows from outside
-A fake room behind the glass, worked out per dot, with curtains, a lamp and furniture (interior mapping). A per-pane value says whether the light is on. The dusk window setting (sky-and-light) sets how much they stand out.
+Windows, glass doors and rooms seen from outside have their own skill: **windows**. Bottles and drinking glasses use tinted glass at 22%, drawn once, and marked as see-through so what is behind it does not smear (film-look).
 
 ## Traps
 - Adding lights later makes all shaders build again: a freeze of seconds. The pool grows once per world.

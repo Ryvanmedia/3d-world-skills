@@ -14,6 +14,8 @@ Water has almost no colour of its own. Every dot of it is four things added up. 
 3. **What the light does in it.** Ripples are lenses: they gather the sun into a net of bright lines on the floor.
 4. **How it moves.** The same ripples must bend the mirror, the floor and the light. Three separate animations look like three stickers.
 
+For a lake, bay or pond with land around it read **shorelines** first: shape of the shore, shallows, wet stones, sedge. For water that bubbles, foams or steams: **hot-water**.
+
 ## Choose by kind
 | Water | Use | Notes |
 |---|---|---|

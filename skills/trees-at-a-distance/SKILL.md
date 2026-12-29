@@ -63,6 +63,8 @@ Re-bake the bough pictures, then the low and high far pictures. Do the same afte
 **One tree vanished and another jumped in.** Seen from a drone. The photograph was of a bushier tree than the real one, from another side and in another shade, and the change took one picture. See "Going from one to the next".
 **At 25 to 60 m they still looked like paper.** By then the boughs were good, and what was wrong was the light: bright bare trunks and limbs on top of crowns of one even brightness, on ground without shadows. See "What makes it read as a tree". Look at the picture small and squint: dark must hold it together.
 **The first cover for the trunk did nothing.** The extra boughs pointed outward like all others, so those in front of the trunk were seen edge-on. Across the trunk, not away from it.
+**Every red tree was one flat neon red, and some green ones were mint.** A real tree turns branch by branch: some are still olive, some already dark, and green leaves hold almost no blue. Do that with a noise as wide as a branch, and call the same function for full leaves, boughs and far pictures, or a tree changes colour as you come nearer. Keep the hue, change how bright it is: pulling everything toward rust turned the golds to peach.
+**The foot of the wood was pure black.** Under the crowns at least a quarter of the light of the sky is left. Film shows shape there, never a hole.
 What it costs: about a fifth more drawing time on a phone than flat pictures. The number of trees goes down by itself when the picture drags.
 
 ## Adapting to your tool

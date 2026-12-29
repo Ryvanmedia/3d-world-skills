@@ -27,9 +27,9 @@ Do them in this order. Each needs the one before. Do not start on small things w
 | 3 | Sky, hour, exposure, colour balance, haze | A grey copy of the picture still shows near, middle and far | sky-and-light, volumetric-mist, soft-shadows |
 | 4 | Ground: scans, grass, stones, plants | No bare patch larger than a room where a camera goes | ground-cover, fills-in-as-you-walk, boulders, surface-textures |
 | 5 | Trees | The wood is dark inside and bright on top; no naked trunks | growing-trees, trees-at-a-distance, leaves-and-wind |
-| 6 | Water | It mirrors more than the sky, and has a wet edge | water, planar-reflection, water-caustics, flow-mapping |
-| 7 | Buildings: reuse a finished one, or build a new one from single stones and boards | It stands flat, a door is 2 m high, nobody can walk or fly through it | building-kit, stone-and-timber, seeded-randomness, weathering |
-| 8 | Rooms, if you can go in | Furnished, lit by its own lamps and fire. Bake the light last: the largest step in realism indoors | modern-interiors, mid-century-modern, tufted-leather, fur-rugs, fabric-leather-wood, baked-light, lamps-and-reflections |
+| 6 | Water | It mirrors more than the sky. Its edge has shallows, wet stones and plants, and no straight cut anywhere round it | water, shorelines, hot-water, planar-reflection, water-caustics, flow-mapping |
+| 7 | Buildings: reuse a finished one, or build a new one from single stones and boards | It stands flat, a door is 2 m high, nobody can walk or fly through it | building-kit, stone-and-timber, worn-stone, windows, seeded-randomness, weathering |
+| 8 | Rooms, if you can go in | Furnished, lit by its own lamps and fire. Bake the light last: the largest step in realism indoors | modern-interiors, mid-century-modern, tufted-leather, outdoor-living, fur-rugs, fabric-leather-wood, baked-light, lamps-and-reflections |
 | 9 | Weather and effects | | snow, fire-smoke-effects |
 | 10 | Named camera spots, then the scene | Your shot checker finds nothing, and you looked at every shot | movie-shots, film-look, fresnel-rim-light |
 | 11 | Speed, checks, publish | Everything under "Before publishing" in check-the-work | speed-and-loading, check-the-work |
@@ -46,7 +46,10 @@ The other layers (normal-mapping, roughness, procedural-noise, ambient-occlusion
 7. **Size gives it away.** A fern as large as a table ruins a whole hillside from the air. Compare everything with a door or a person.
 8. **What is solid is solid for everyone.** Walking and flying use the same collision bodies.
 9. **Look for the cause.** What looked like badly shaped rocks was badly shaped land. Fix the cause in the engine or the skill, never in one scene's file, so every scene gets it.
-10. **Fallbacks are what people see.** Many people watch on a phone, upright, often on the lightest quality setting. Look at that one first.
+10. **Look from the highest point, and follow every road to its end.** What is fine from the shore ends in a straight line from the summit.
+11. **Glass mirrors a tenth and shows the rest.** What it mirrors must be the real land of that world, and behind it there has to be a room.
+12. **Grass is a surface first and blades second.**
+13. **Fallbacks are what people see.** Many people watch on a phone, upright, often on the lightest quality setting. Look at that one first.
 
 ## Decide your rules up front
 Write your project's taste rules where every helper can see them (a project CLAUDE.md works well), for example:

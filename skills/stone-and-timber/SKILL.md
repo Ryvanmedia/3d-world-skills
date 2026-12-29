@@ -21,13 +21,13 @@ The same builder makes pillars, low garden walls and dry stone walls.
 ## Arches and bridges
 - Half circles standing in the water, so with the reflection they close into rings. They get smaller toward the banks.
 - Long thin stones on edge round the arch, 10 to 23 cm thick, no two alike.
-- 1,500 stones that stick out of the face by a few cm. Without them the wall is flat when you look along it.
+- Faces, road and top slabs are single worn stones (worn-stone), some standing out by a few cm. Without that the wall is flat when you look along it.
 - Darker and greener within 1.6 m of the water. Real boulders round each pier, never boxes: see boulders.
 - Even steps round the arch, not along its width, or its foot is square.
 - Test all sides, also from below.
 
 ## Paths
-Flagstones along a smooth curve. Each row is split at random so joints never line up, each stone follows the slope, 3% are missing, 3.5 cm gaps.
+Real stones fitted to each other along a smooth curve, see **worn-stone**. Everything old (bridges, paths, garden walls, ruins) is best built that way.
 
 ## Timber
 - Board walls: boards 20 cm high, 2.2 to 4.2 m long, a gap of 4 mm, each with its own shade. Boards close the corners. Every opening gets a frame 13 cm wide.
@@ -36,7 +36,7 @@ Flagstones along a smooth curve. Each row is split at random so joints never lin
 
 ## Style
 - Decide the style of each building before you build it, and keep it. For example: a modern main house in field stone, warm timber, low metal roofs and large glass, and the rustic log look kept for a cabin. Mixing both on one building reads as a mistake.
-- From outside, windows can show a whole room behind the glass at almost no cost: a fake room drawn in the window's shader (interior mapping). Use it for every house nobody enters.
+- Windows: see **windows**.
 - What only counts close up (gutters, barrels, firewood, ivy) is built as you walk up, by a close-up layer that adds it near the camera.
 
 ## Traps
@@ -56,6 +56,7 @@ Floors, walls, ceilings and trims use a sanded wood surface, such as clean pine.
 
 **Every room was panelled in driftwood.** One scan of cracked wood lay on floors, walls and ceilings alike, without a joint, so nothing said "board". A plank is recognised by its joints and knots, not by its grain.
 **Stones had fur.** On the sides of each stone the picture was pulled into long streaks, plain to see at a window or beside the hearth. The side borrowed its place in the picture from the front. Now the picture is folded round the edge: the further back a point lies, the further out it is looked up. Do this for every bulging shape, or lay the picture on from three sides (triplanar mapping), as a rock material does.
+**Stone in full sun looked like cream plaster**, and from the air every wall was a row of white dots. Stone that stands in the rain is a third darker than a clean sample: darken it outdoors only. The same goes for bare steel: a bright rail in low sun is a white line across the picture, so make rails outside dark bronze.
 
 ## Adapting to your tool
 - **three.js / WebGL / WebGPU** (the reference build): stones and boards are separate kit pieces merged per material; joints, knots and edge darkening come from a node material reading each board's edge positions.

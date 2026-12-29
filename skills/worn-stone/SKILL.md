@@ -1,0 +1,56 @@
+---
+name: worn-stone
+description: How to make stone look ancient and used - cracks here and there, moss in the joints, lichen, uneven and sunken stones, chipped corners, hollows worn by feet - in any 3D tool or engine. Use for old bridges, walkways, flagstones, steps, castles, ruins, temples, garden walls, wells, cobbled streets, and whenever stonework looks new, flat, too even or like a picture of stone on a box. For walls and houses of clean stone use stone-and-timber.
+---
+
+# Worn stone
+
+*For masonry that should look centuries old. The numbers came from a real-time engine; tune them to your own scale and renderer.*
+
+Two halves that need each other: **the shape is worn** and **the surface is aged**. A flat box with an old picture on it still looks new, and a worn shape with a clean surface looks like clay.
+
+## The shape
+Write one builder that fills a flat field with stones fitted by eye (Voronoi cells from jittered rows), and hand it a function that says where a spot of that field lies in the world. One call then paves a curved path, a humped bridge or a leaning wall.
+
+| Setting | Path | Bridge road | Wall face |
+|---|---|---|---|
+| Stone size, metres | 0.56 × 0.47 | 0.5 × 0.42 | 0.4 × 0.2 |
+| Gap | 0.034 | 0.022 | 0.016 |
+| How different in size and place (0 to 1) | 0.36 | 0.42 | 0.9 |
+| Share broken in two | 0.17 | 0.14 | 0.05 |
+| Share that is gone | 0.025 | 0 | 0 |
+| How far the outer edge jumps in and out | 0.16 | 0 | 0 |
+| How much each one leans (slope) | 0.05 | 0.035 | 0.14 |
+| How far feet wore the middle down | 0.016 | 0.014 | 0.02 |
+
+What wears in what order: corners go first (a nick, not a round), then the edge bulges in and out by 2 to 3.5 cm, then the shoulder rounds off (2 to 4 cm), last the middle gets a hollow.
+
+About a third of long top slabs have cracked right through: two outlines with a crooked line between them, one 8 mm lower. Throw away splinters: anything whose middle is closer to its edge than a seventh of a stone.
+
+## The surface
+1. **Cracks in patches.** One crack picture lies on twice, at two sizes, and only where a slow noise says the stone was weak. Whole stretches have none. A crack is dark **and** has a slope to each side.
+2. **Grey first.** Old stone loses 45% of its colour and goes dark where water lingers.
+3. **Lichen**: pale round crusts, now and then an orange one, on what sees the sky.
+4. **Moss from the joints inward.** It starts at the foot of each stone, creeps over the edge, goes further in shade and on what lies flat, and never reaches the middle where people walk. Store on every corner how close to the foot it is; the material reads that.
+5. **Between the stones**: dark earth, grit and moss, 2.6 cm below the crowns. Never pale mortar.
+
+Moss runs from (0.026, 0.032, 0.012) to (0.1, 0.108, 0.04) in linear colour. Brighter is paint.
+
+## Traps
+- Age stone outdoors only. Indoors nothing is rained on. And do not wear everything: a new house has clean stone.
+- **Fur on the sides.** The side of a stone must not borrow its picture from the top, or it is combed into streaks. Give it a strip of its own, wound once round the stone, and keep the light on the shoulder smooth across the seam.
+- A crack picture used a second time, turned by 90 degrees, needs its slopes turned back as well, or its cracks stand up like veins.
+
+## Biggest problem found, and the fix
+**The bridge and the paths were pictures of stone.** From two steps away the road was one flat photograph of cobbles, and the path was made of eight-sided tiles of one height. No surface could save that. Now every stone you can walk up to is a real one.
+**Then nothing was aged at all**, and nothing said so: a material whose picture was already loaded was finished before it knew that it stood outdoors. If an effect does not show, first ask whether it is on.
+Third: **the moss was a bright even green** and looked sprayed on. Darker, later, with softer ends.
+
+## Adapting to your tool
+- **three.js / WebGL / WebGPU** (the reference build): stones built once on the CPU and merged per material, with "closeness to the foot" as a vertex attribute; cracks, lichen and moss in a node material.
+- **Blender**: Geometry Nodes (points, Voronoi cells or Cell Fracture, extrude, random tilt), Bevel with a noise-driven width; moss from an Ambient Occlusion or Pointiness mask times the up direction.
+- **Custom C++ (OpenGL / Vulkan / DirectX)**: the same generator on the CPU, one extra vertex value for the moss, one wear texture (slope, crack, moss) sampled twice in the fragment shader.
+- **Game engines**: Unreal PCG or Geometry Script with a layered material and vertex paint; Unity Shader Graph with vertex colour; Godot ArrayMesh with a ShaderMaterial.
+
+## Check
+Stand on the bridge and look down at your feet, then along the wall, then at the top slabs from the side, 60 cm away. You should find, without searching: a cracked stone, a mossy one, a clean one, one that sank and one that tilts. If every stone has a bit of everything, it is wallpaper again.

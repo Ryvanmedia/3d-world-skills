@@ -1,6 +1,6 @@
 # 3D world skills for Claude
 
-42 skills that teach Claude how to build realistic 3D worlds: land, sky and light, water, trees, buildings, rooms, film shots, speed, and how to check the result. They were learned the hard way, building walkable, filmable worlds in a real-time engine, and are written so they work with **any** 3D tool: three.js or Babylon, Blender, a custom C++ engine (OpenGL, Vulkan, DirectX), Unreal, Unity or Godot.
+47 skills that teach Claude how to build realistic 3D worlds: land, sky and light, water, trees, buildings, rooms, film shots, speed, and how to check the result. They were learned the hard way, building walkable, filmable worlds in a real-time engine, and are written so they work with **any** 3D tool: three.js or Babylon, Blender, a custom C++ engine (OpenGL, Vulkan, DirectX), Unreal, Unity or Godot.
 
 Each skill is one folder with a `SKILL.md`: when to use it, the steps, the numbers that work, the mistakes already made, how to adapt it to your tool, and how to check it.
 
@@ -28,9 +28,9 @@ Claude picks a skill by its description, so you do not have to name it. Copy `ST
 |---|---|
 | The whole order | new-world (with `scene-spec-template.md`) |
 | Surfaces | surface-textures, normal-mapping, roughness, procedural-noise, fabric-leather-wood, weathering, subsurface-scattering |
-| Water | water, flow-mapping, planar-reflection, water-caustics |
+| Water | water, shorelines, hot-water, flow-mapping, planar-reflection, water-caustics |
 | Nature | fills-in-as-you-walk, growing-trees, trees-at-a-distance, boulders, leaves-and-wind, ground-cover, terrain-and-erosion, mountain-resort, real-mountains, snow |
-| Building | building-kit, stone-and-timber, modern-interiors, mid-century-modern, tufted-leather, fur-rugs, boats-and-vehicles, seeded-randomness |
+| Building | building-kit, stone-and-timber, worn-stone, windows, modern-interiors, mid-century-modern, tufted-leather, outdoor-living, fur-rugs, boats-and-vehicles, seeded-randomness |
 | Light | sky-and-light, soft-shadows, volumetric-mist, fresnel-rim-light, baked-light, ambient-occlusion, lamps-and-reflections |
 | Film | film-look, movie-shots, fire-smoke-effects |
 | Finishing | speed-and-loading, check-the-work (with ready checking tools) |

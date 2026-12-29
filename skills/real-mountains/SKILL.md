@@ -34,6 +34,8 @@ Steps 1 to 4 are offline scripts. To add a place: name, latitude and longitude o
 
 ## Biggest problem found, and the fix
 **Too blue.** Seen through a long lens the first ridge was a flat blue cut-out. Blue is now taken out by 0.084 per km and not 0.098, so more of the woods' own colour is left. Not solved: at a 14 degree lens the trees on the far shore are visibly pictures. Keep long lenses off them, or put grown trees there.
+**From a summit the far woods dripped like wet paint.** Two causes. The picture of the slopes was laid out as seen from the valley, so from the mountain its crowns were pulled long: lay it out from between the places people look from. And the nearest slopes of the survey hold crowns as big as houses: close by, use only their colour and draw crowns of the right size on it.
+**Far autumn was pink confetti.** Bright red seen through blue air turns pink. Far off, use a third less red, half the brightness, fewer turned trees, and deeper shade between crowns.
 
 ## Adapting to your tool
 - **three.js / WebGL / WebGPU** (the reference build): a cylinder of strips with baked colour, normal and distance, lit in a node material, with per-channel extinction by distance and a numeric skyline.
