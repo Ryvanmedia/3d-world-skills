@@ -60,6 +60,8 @@ A renderer's own counters can reset in the middle of a picture (three.js `render
 **Seen from the lawn, the kitchen and every bedroom were drawn behind solid walls.** Leaving them out took a fifth off the draw calls and an eighth off the triangles, and drawing the shadows takes 14 to 18% less time. Counting windows alone brought almost nothing, because the front is mostly glass; the inner walls made the difference.
 **The first version hid 306 things for good**, window glass among them: a test gave "nothing" where "no" was needed. The before and after pictures were the same, because both had the fault. Compare with the published version, not only with your own switch turned off, and count what is hidden without anyone knowing why.
 Not solved: the house view is still the heaviest of all.
+**Every leaf paid for snow in a world without any.** Four looks into a picture and then times nothing: a wood is the last place to waste work. Skip the whole step when its switch is off (a branch on a uniform). The switch must be the same for the whole draw. With that, and by never looking up the same picture twice in one material, the leaves got real shade on them and the woods still draw as fast as before.
+**A timing said 19% slower, then 4%, then 20% for the same build.** Two runs one after the other compare the mood of the machine. Open both versions side by side, take one picture of each in turns, and compare the middle and the fastest of twelve.
 
 ## Adapting to your tool
 - **three.js / WebGL / WebGPU** (the reference build): progressive loading, shared materials and uniforms, InstancedMesh, LOD objects and billboard impostors; `renderer.compile` or an off-screen draw for warm-up.

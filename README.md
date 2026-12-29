@@ -1,6 +1,6 @@
 # 3D world skills for Claude
 
-47 skills that teach Claude how to build realistic 3D worlds: land, sky and light, water, trees, buildings, rooms, film shots, speed, and how to check the result. They were learned the hard way, building walkable, filmable worlds in a real-time engine, and are written so they work with **any** 3D tool: three.js or Babylon, Blender, a custom C++ engine (OpenGL, Vulkan, DirectX), Unreal, Unity or Godot.
+62 skills that teach Claude how to build realistic 3D worlds: land, sky and light, water, trees, buildings, rooms, film shots, speed, and how to check the result. They were learned the hard way, building walkable, filmable worlds in a real-time engine, and are written so they work with **any** 3D tool: three.js or Babylon, Blender, a custom C++ engine (OpenGL, Vulkan, DirectX), Unreal, Unity or Godot.
 
 Each skill is one folder with a `SKILL.md`: when to use it, the steps, the numbers that work, the mistakes already made, how to adapt it to your tool, and how to check it.
 
@@ -34,6 +34,10 @@ Claude picks a skill by its description, so you do not have to name it. Copy `ST
 | Light | sky-and-light, soft-shadows, volumetric-mist, fresnel-rim-light, baked-light, ambient-occlusion, lamps-and-reflections |
 | Film | film-look, movie-shots, fire-smoke-effects |
 | Finishing | speed-and-loading, check-the-work (with ready checking tools) |
+| Towns | city-buildings, city-distance-and-haze, streets-and-parking, stone-paving, coloured-facade-light, realistic-cars |
+| Gardens and pools | lawns, hedges-and-planting, palms, swimming-pools |
+| Blender and finished clips | blender-kit (with working Python tools), render-on-a-desktop-gpu, steady-video |
+| Keeping and borrowing things | asset-library, licensed-models |
 
 **Ten realism layers belong in every world from the first minute:** procedural noise, normal mapping, roughness, ambient occlusion, soft directional shadows, subsurface scattering, planar reflection, water caustics, Fresnel rim light and volumetric mist. Give each a strength you can turn per scene (1 as tuned, 0 off), so a new scene starts with all of them on.
 

@@ -23,6 +23,8 @@ In this order. Each one alone changes more than any amount of sharper pictures:
 3. **Covered wood.** You should hardly see the trunk of a spruce, nor a bare limb of a maple in leaf. Boughs that point outward are seen edge-on when they point at you and hide nothing. So cover shoots lie across the trunk and along the big limbs.
 4. **A shadow on the ground.** Lay the shadow of every tree on soil, grass and ferns. Without it trees look like stickers on a lit lawn.
 5. **Many small pieces with depth**: the boughs below.
+6. **Leaf on leaf.** Leaves throw shade on the leaves behind them. Real shadows are too coarse for that beyond some 10 m, so it is worked out from a picture of holes, looked up along the way the light travels, by the same rule for all three forms of a tree. The spots are 15 cm and 1.5 m wide. Without this a whole branch has one brightness, and one brightness is paper.
+7. **No mirror.** A branch card must not reflect the pale sky, or whole patches turn milky grey. Keep 6% of the shine of the sun and 40% of the sky's.
 
 ## Light in the wood (one small shared tree-light module)
 - One sun function each for the many instanced copies, for a tree with meshes of its own, and for the far photographs. **One rule for all three**, for leaves and for wood. If one form has its own idea of light, you see the change from near to far.
@@ -65,6 +67,7 @@ Re-bake the bough pictures, then the low and high far pictures. Do the same afte
 **The first cover for the trunk did nothing.** The extra boughs pointed outward like all others, so those in front of the trunk were seen edge-on. Across the trunk, not away from it.
 **Every red tree was one flat neon red, and some green ones were mint.** A real tree turns branch by branch: some are still olive, some already dark, and green leaves hold almost no blue. Do that with a noise as wide as a branch, and call the same function for full leaves, boughs and far pictures, or a tree changes colour as you come nearer. Keep the hue, change how bright it is: pulling everything toward rust turned the golds to peach.
 **The foot of the wood was pure black.** Under the crowns at least a quarter of the light of the sky is left. Film shows shape there, never a hole.
+**In the middle distance it was paper again.** Shade between trees was right, the pictures of branches were right, but each branch was lit from edge to edge as one card and mirrored the sky. On phones it was also a third too large, so every leaf was as big as a dinner plate. Fixed with leaf on leaf shade, no mirror, a dark foot and light tips on every branch, and more, smaller branches. Folding them on phones as well showed no difference and cost 5%, so there they stay flat. The first try was too strong: black shade and emerald leaves. The grey veil had hidden how loud the green was. Green leaves are olive.
 What it costs: about a fifth more drawing time on a phone than flat pictures. The number of trees goes down by itself when the picture drags.
 
 ## Adapting to your tool

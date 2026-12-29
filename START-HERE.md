@@ -36,6 +36,8 @@ Do them in this order. Each needs the one before. Do not start on small things w
 
 The other layers (normal-mapping, roughness, procedural-noise, ambient-occlusion, subsurface-scattering) belong in every material from the start. Open those skills to make a new material or when that layer looks wrong. Vehicles: boats-and-vehicles.
 
+**For a town, a garden or a hotel** open these as well: city-buildings, streets-and-parking, stone-paving, realistic-cars, coloured-facade-light, city-distance-and-haze, lawns, hedges-and-planting, palms, swimming-pools. For work in Blender: blender-kit, render-on-a-desktop-gpu, steady-video. Before you use a thing made by someone else: licensed-models. To keep a finished thing for the next scene: asset-library.
+
 ## Ideas that made the difference
 1. **Light before detail.** Most of what looked "fake" was missing shade, not missing detail. Before adding anything ask: is it dark where light cannot reach?
 2. **One rule for light, near and far.** The same tree is drawn three ways by distance. All three must use the same code for sun and sky, or you see it change.
@@ -67,7 +69,7 @@ Write your project's taste rules where every helper can see them (a project CLAU
 
 ## Things the reference build had not solved yet
 Plan time for these if you need them; the skills say little about them.
-- Towers and city streets.
+- Towers and city streets, live in a real-time engine. The town skills come from a Blender film scene.
 - Life under water: light shafts, fish, drifting particles.
 - A crater, glowing lava and a tall smoke column.
 - Dunes, sea waves, rain.

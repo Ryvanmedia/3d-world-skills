@@ -31,6 +31,8 @@ Water in a pale tub is only **slightly** green-blue: take out red at 0.62 per me
 - Sliding one sheet of bubbles stretches it. Two sheets take turns, each fading in and out, and spread by only a few per cent, or the froth is combed into streaks.
 - Take the slopes of the waves from a stored slope picture, not from differences between heights: those show the dots of the picture as little blocks.
 - Everything that lies on the water has to ask the same height function as the water, or bubbles sink into the waves or float over them.
+- **A picture built from several earlier ones** (how phones get a sharp picture out of small ones) holds on to old detail on whatever stands still. Froth stands still and changes all the time, so old froth sticks to new froth in little squares. Mark such water (one spare number next to its motion vector) and let the new picture count for more than half there.
+- **Bubbles finer than a dot of the screen.** A hard yes or no for each gives stairs. Where one dot covers more than about 2 mm of water, go over to how thick the froth is on average.
 - All jets in step look like a machine. Different speeds, different sizes.
 - The froth is as rough as snow (0.7), the water between as smooth as glass (0.045). One value for both is plastic.
 
@@ -38,6 +40,8 @@ Water in a pale tub is only **slightly** green-blue: take out red at 0.62 per me
 **The first tub was a turquoise sheet with white patches.** It had one colour, no depth, and the patches were clouds. It was called done because it moved. Now you look into it.
 **The second was all milk.** The clouds over the jets reached from wall to wall, so nothing was clear and nothing looked wet. Their reach came down from 44 to 27 cm.
 **Then it foamed but did not boil.** The bubbles were part of a picture and lay flat, and the drops were too few and too fine to see from a chair. Bubbles and splashes are now real shapes that stand on the moving water.
+
+**The froth on a phone was made of little squares, in one flat grey.** Sharper bubbles made it worse, because the fault was not in the water at all: the step that joins several pictures into one glued old froth to new. When a pattern lines up with the screen and not with the thing, look at how the picture is put together. Then the froth got a body: cooler where it is thin, white where it is heaped, grey in the hollows, darker inside each bubble ring.
 
 ## Adapting to your tool
 - **three.js / WebGL / WebGPU** (the reference build): one mesh of 5 cm squares moved in the vertex stage, a node material that follows the look into a box, instanced drops and steam cards.
