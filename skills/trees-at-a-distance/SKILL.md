@@ -53,6 +53,11 @@ Someone flying a drone must never see a tree swap. Five things together do it, a
 ## After changing a species
 Re-bake the bough pictures, then the low and high far pictures. Do the same after changing the twig and leaf counts, the bark colour or anything in the grow step. Bump the version in the pictures' cache key, or people keep the old pictures.
 
+## In an offline renderer
+Boughs and impostors save time on a graphics card in real time. A path tracer does not need them: it can draw 20,000 trees from 18 grown ones by instancing. Use ten full trees to 600 m, eight light ones (detail 0.1, 5,000 to 19,000 faces, larger leaves) beyond, and clumps from 2.4 km. Make the light ones 1 m high and 1 m wide, so the size of each place is its scale.
+
+What decides is the size of the picture: at 1280 × 720 with noise removal a tree 150 m away becomes moss. Render at 1920 × 1080 or more before blaming the tree.
+
 ## Biggest problem found, and the fix
 **The woods looked like paper.** From 15 m on, each tree was one flat picture, lit as one flat thing. Sharper pictures did not help: paper with more dots is still paper. What helped was depth: many small pieces that shade each other.
 **Then each bough looked like one giant leaf.** The pictures had no gaps and one brightness. Now a quarter of the leaves is left out (maple 42%, needles 12%), each leaf has its own shade, and it is darker between them.

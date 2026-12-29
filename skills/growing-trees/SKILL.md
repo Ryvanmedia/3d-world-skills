@@ -24,6 +24,23 @@ A tree is not modelled, it is grown. Every tree gets a seed and follows the rule
 12. **Sun on wood comes in flecks.** Inside a crown light only gets through the holes between leaves. The shared tree-light code must give trunks and limbs that, for single trees and for instanced copies. Without it a limb is lit from end to end and shines like a pole, close by most of all.
 13. **Bark is darker than you think.** A bark tint of 0.55 to 0.72 for maple, beech and oak. At 0.8 to 0.95 every limb in the sun shone like a bare pole from the drone.
 
+## A ready grower
+`blender-kit/tools/grow_tree.py` grows trees another way, which gives fuller broad crowns with no visible rule: **space colonisation**. Fill the crown with points the tree wants to reach, and let branches grow a step at a time toward the nearest free points. A point is used up when a branch comes close. Limbs then share the light as real ones do. Plain numpy and scipy, 0.1 to 0.3 s a tree.
+- `grow('live_oak', seed=7)` gives wood, leaves and the places where flowers go. `plants.py` turns it into Blender objects.
+- **Crown points** 3,000 to 11,000 in overlapping lobes, thinned by soft 3D noise so foliage hangs in clouds with sky between them. An even cloud gives a lollipop.
+- **Thickness by the pipe rule:** a limb is as thick as all the twigs it feeds (power 2.25 to 2.4). Then scale so the trunk is 1.7 to 2% of the height, 3.6% for an old oak.
+- **Momentum.** Each step keeps 85% of the last direction. Without it branches zigzag.
+- **Three fine shoots past every twig end,** 10 to 25 cm long. Leaves and flowers sit on those. Without them leaves float beside bare sticks.
+- Counts that looked right: 34,000 leaves for a 10 m oak, 19,000 for an 11 m mahogany, 10,000 for a 6 m street tree. For trees beyond 300 m use detail 0.1: 1,000 to 3,500 larger leaves on the same skeleton.
+
+## Trees in blossom
+1. **Find out which tree it is.** "Pink cherry" in a warm country is usually a trumpet tree or a crepe myrtle, with an open crown, dark limbs you can see through, and flowers in round heads at the tips. A cherry has flowers all along the branches.
+2. **Flowers are heads, not dots.** 11 to 19 trumpet flowers in a ball 20 cm wide, each with a tube and five uneven petals. 500 to 1,000 heads on a 7 to 9 m tree.
+3. **Uneven.** One side of the tree is thinner. Low and inside there are few. Sizes from 0.55 to 1.2.
+4. **Colour in five steps,** from deep at the throat to nearly white at the rim, linear (.44, .135, .34) to (.86, .65, .80). Each head and each tree slightly different. One flat pink is what makes blossom fake.
+5. **A few young leaves** on a third of the shoots, and **fallen petals** under the tree, 500 to 900, dense near the trunk and drifting to one side.
+6. **Every tree in view is a different seed.** People count blossom trees.
+
 ## Add a species
 Copy the closest entry in your species table and change: tall, wide, bare (trunk without branches), leader or forks, up (branch angles), sag, lift, crook, whorl, gap, hang, and the spray (needles or leaves, leaf length in metres, how many, in pairs or not). Look at photos of the real tree in winter first: the bare shape matters more than the leaves. It needs a leaf picture (4 leaves in a 2 × 2 grid with a strip of bark under them) and two bark pictures; list them with the species.
 
@@ -47,11 +64,15 @@ Ideas: palm (leader, no branches, one crown of long fronds), willow (hang above 
 
 **Trunks were black and crowns looked painted.** The bark scans were twice as dark as real bark; they are now lifted by 1.32 (1.75 was too much: pale poles close up). The far pictures had 13 dots for a metre of tree; they now have 51, and each spot knows how deep it lies in the crown, so a tree shades itself. Bake the far pictures again after changing a species.
 
+**The blossom trees looked like plastic.** One scanned tree, copied 19 times, in one strong pink. More detail in the scan did not help. Growing each tree from its own seed, flowers as separate heads in five pinks, and seeing the dark limbs through the crown did.
+
+**Leaves picked from photographs came out nearly black.** A photograph shows leaves already shaded by their neighbours. Make the leaf 1.5 to 1.7 times brighter than the colour you want the crown to have.
+
 **Bare poles stuck through the leaves.** Twigs grow outward, so between two of them you looked straight at a trunk as bright as the leaves. Cover it and darken it: together that did more than twice as many leaves. After a change here take the photographs again, see trees-at-a-distance.
 
 ## Adapting to your tool
 - **three.js / WebGL / WebGPU** (the reference build): a plain JS grow function emits tube meshes for wood and one merged or instanced leaf mesh per tree; light by depth goes into vertex colours or an AO input.
-- **Blender**: Geometry Nodes (Curve Line, Resample, Instance on Points, Curve to Mesh) or the Sapling Tree Gen add-on; put crown depth in a colour attribute and feed it to the Principled BSDF and Translucent mix.
+- **Blender**: `blender-kit/tools/plants.py`, or Geometry Nodes (Curve Line, Resample, Instance on Points, Curve to Mesh); put crown depth in a colour attribute and feed it to the Principled BSDF and Translucent mix (30 to 40% through the leaf).
 - **Custom C++ (OpenGL / Vulkan / DirectX)**: the same recursive generator on the CPU, writing one vertex buffer for bark and one instanced leaf buffer, with depth-in-crown as a vertex attribute.
 - **Game engines**: Unreal and Unity both import SpeedTree, or run your generator as an editor tool (Unreal PCG / Procedural Mesh, Unity Mesh API with LOD Group); Godot via ArrayMesh or SurfaceTool in a tool script.
 
