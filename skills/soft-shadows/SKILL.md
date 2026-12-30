@@ -18,6 +18,7 @@ The sun is a disc, not a point. A post is sharp at its foot and its top is a blu
 4. Nothing found in step 1: one look is enough. Most of a sunny picture is like that, and it halves the price.
 
 ## Traps
+- Leaves showed a pattern like woven cloth. Among leaves a wide search finds something everywhere, and with a circle that turns from dot to dot only noise is left. They get four fixed looks and nothing else. See leaves.
 - **Slanting ground shadows itself** when the blur is wide. Every look has to follow the slope it starts from: how much depth changes per metre sideways, worked out from the surface direction, held at 7. More bias instead makes shadows float.
 - The shadow map's second coordinate runs the other way round. Forgetting it moves the shadow against the blur.
 - A shadow map covers 68 x 52 m. Beyond that the shade worked out before takes over (sky-and-light).

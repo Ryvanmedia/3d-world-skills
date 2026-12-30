@@ -57,7 +57,7 @@ Someone flying a drone must never see a tree swap. Five things together do it, a
 5. **The line itself moves slowly.** When the machine gets faster or slower, the LOD edge creeps to its new place.
 
 ## After changing a species
-Re-bake the bough pictures, then the low and high far pictures. Do the same after changing the twig and leaf counts, the bark colour or anything in the grow step. Bump the version in the pictures' cache key, or people keep the old pictures.
+For needles, first photograph the twigs that stand there close up. Then re-bake the bough pictures, then the low and high far pictures. Do the same after changing the twig and leaf counts, the bark colour or anything in the grow step. Bump the version in the pictures' cache key, or people keep the old pictures.
 
 ## Biggest problem found, and the fix
 **The woods looked like paper.** From 15 m on, each tree was one flat picture, lit as one flat thing. Sharper pictures did not help: paper with more dots is still paper. What helped was depth: many small pieces that shade each other.

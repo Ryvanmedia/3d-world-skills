@@ -9,6 +9,8 @@ description: How to grow real trees in code or nodes, each from its own seed - t
 
 A tree is not modelled, it is grown. Every tree gets a seed and follows the rules of its species. Same seed, same tree. Different seed, a different tree of the same kind.
 
+**Tied to the leaves skill.** This one grows the wood and says where each leaf sits; leaves makes the leaf itself: veins, light through it, bites, colour, and needles one by one. Open both for every species.
+
 ## The steps (one grow function, plain maths in metres)
 1. **Size.** Height from the species' range; crown width and trunk from the height.
 2. **The crown's edge.** An outline per species with lumps from noise, so no two sides are alike. Branches stop there, which is what makes a tree recognisable from far off.
@@ -25,7 +27,7 @@ A tree is not modelled, it is grown. Every tree gets a seed and follows the rule
 13. **Bark is darker than you think.** A bark tint of 0.55 to 0.72 for maple, beech and oak. At 0.8 to 0.95 every limb in the sun shone like a bare pole from the drone.
 
 ## Add a species
-Copy the closest entry in your species table and change: tall, wide, bare (trunk without branches), leader or forks, up (branch angles), sag, lift, crook, whorl, gap, hang, and the spray (needles or leaves, leaf length in metres, how many, in pairs or not). Look at photos of the real tree in winter first: the bare shape matters more than the leaves. It needs a leaf picture (4 leaves in a 2 × 2 grid with a strip of bark under them) and two bark pictures; list them with the species.
+Copy the closest entry in your species table and change: tall, wide, bare (trunk without branches), leader or forks, up (branch angles), sag, lift, crook, whorl, gap, hang, and the spray (needles or leaves, leaf length in metres, how many, in pairs or not). Look at photos of the real tree in winter first: the bare shape matters more than the leaves. It needs a leaf picture (4 leaves in a 2 × 2 grid with a strip of bark under them) and two bark pictures; list them with the species. For the close-up form of its leaves or needles see leaves.
 
 Ideas: palm (leader, no branches, one crown of long fronds), willow (hang above 1.5), dead tree (no sprays), alien (leader, whorl 3, lift 1.5), coral (forks, no hang, no wind).
 

@@ -7,12 +7,14 @@ description: How to draw leaves, needles and grass so they have soft edges, let 
 
 *Foliage shading and layered vertex wind. The numbers came from a real-time browser engine; tune them to your own scale and renderer.*
 
+How the leaf itself looks (veins, damage, colour, light through it) is in the leaves skill; this one is about its edges and its movement.
+
 Keep all of it in one foliage module, so scanned plants, library plants and grown trees share it.
 
 ## Soft edges
 A needle thinner than a dot on the screen should cover part of it. A hard cut-off turns it into a blob or drops it. Let the alpha cut-off change from dot to dot and frame to frame, and the smoothing over time averages it out.
 - Near (under 1.5 m): a clean cut. Far (over 34 m): lower the cut-off, so crowns close up again.
-- Needles: spread 0.5, middle 0.5. Leaves: 0.4 and 0.45. Library plants: 0.2.
+- Needles: spread 0.8, middle 0.46, and soft right in front of you too: cut off hard, a twig turns into a lobed leaf. Leaves: 0.4 and 0.45. Library plants: 0.2.
 
 ## Light on both sides
 - Draw both sides. Turn the normal with the face direction, or half of all leaves go black.

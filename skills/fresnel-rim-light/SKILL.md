@@ -20,7 +20,7 @@ Every surface mirrors more when you see it from the side. With the sun behind a 
 | Sun side | that side of the edge faces the sun | wrapped a little round |
 | Sun gets there | shade worked out before | 0 to 1 |
 | Colour | the sun, times 0.62, tinted by the surface | |
-| Sky | a weak cool edge from the sky, always there | 0.3 |
+| Sky | a weak cool edge from the sky, 8% of it left where the sky is hidden | 0.3 |
 
 It fades out between 25 and 90 m.
 
@@ -30,6 +30,7 @@ Put the sun behind the subject and to one side, 30 to 60 degrees off the line of
 ## Traps
 - Flat walls and floors seen at a flat angle are "edge" everywhere. Without the test for roundness every floor turns white in the distance.
 - White edges on everything looks like a video game. If you notice the rim before the person, it is too strong.
+- Leaves and needles get none. A needle is nothing but edge, and with this line round it a spruce turns steel blue. Trunks deep in a wood had a pale outline from it as well.
 - It goes under the haze, not on top, or far trunks shine through the mist.
 
 ## Biggest problem found, and the fix

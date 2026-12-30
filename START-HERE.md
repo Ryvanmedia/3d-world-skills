@@ -26,7 +26,7 @@ Do them in this order. Each needs the one before. Do not start on small things w
 | 2 | Shape the land | From eye height two ridges stand behind each other, and no mountain fills the sky | terrain-and-erosion, real-mountains, mountain-resort |
 | 3 | Sky, hour, exposure, colour balance, haze | A grey copy of the picture still shows near, middle and far | sky-and-light, volumetric-mist, soft-shadows |
 | 4 | Ground: scans, grass, stones, plants | No bare patch larger than a room where a camera goes | ground-cover, fills-in-as-you-walk, boulders, surface-textures |
-| 5 | Trees | The wood is dark inside and bright on top; no naked trunks | growing-trees, trees-at-a-distance, leaves-and-wind |
+| 5 | Trees | The wood is dark inside and bright on top; no naked trunks; a leaf half a metre away has veins | growing-trees and leaves (always together), trees-at-a-distance, leaves-and-wind |
 | 6 | Water | It mirrors more than the sky. Its edge has shallows, wet stones and plants, and no straight cut anywhere round it | water, shorelines, hot-water, planar-reflection, water-caustics, flow-mapping |
 | 7 | Buildings: reuse a finished one, or build a new one from single stones and boards | It stands flat, a door is 2 m high, nobody can walk or fly through it | building-kit, stone-and-timber, worn-stone, windows, seeded-randomness, weathering |
 | 8 | Rooms, if you can go in | Furnished, lit by its own lamps and fire. Bake the light last: the largest step in realism indoors | modern-interiors, mid-century-modern, tufted-leather, outdoor-living, fur-rugs, fabric-leather-wood, baked-light, lamps-and-reflections |

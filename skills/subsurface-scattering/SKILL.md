@@ -18,6 +18,8 @@ Skin, wax, leaves and snow let light in and send it out somewhere else. Two thin
 ## Leaves
 One step turns a scanned plant into one that lets light through. Settings in use: "through" 0.6 for broad leaves, 0.32 for needles, 0.3 for library plants, 0.5 for grass. Light coming through is tinted yellow-green (1.05, 1.1, 0.55). The glow is strongest looking straight at the light through the leaf (power 4), with a small constant part of 0.12 so a crown never goes black.
 
+A leaf right in front of you lets light through between its veins and in a deeper colour: see leaves.
+
 ## Everything else
 0. One strength per scene: "glow" 1, from 0 to 2.
 1. Make the soft material with a kind (skin, wax, snow, marble), a colour map and a normal map. Keep the numbers per kind in one table.
