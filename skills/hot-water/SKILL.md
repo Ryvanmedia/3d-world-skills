@@ -24,7 +24,7 @@ List them as positions in metres. Everything below asks one question, "how close
 The tub needs no hole and no second picture. Bend the look at the surface (1.33) and follow it to the wall, the bench (40 cm down) or the floor (86 cm down) of a box, all worked out per dot. There it finds pale speckled acrylic, steel jets, dancing light and the lamps under the bench. A hot spring uses the same with rock for acrylic.
 
 ## Colour
-Water in a pale tub is only **slightly** green-blue: take out red at 0.62 per metre, green at 0.13, blue at 0.12. Froth is white, not blue. In the evening the tub's own lamps light the froth from below.
+Water in a pale tub is only **slightly** green-blue: take out red at 0.62 per metre, green at 0.13, blue at 0.12. Froth is white, not blue, **also in the shade**: light bounces from bubble to bubble and comes out everywhere. So part of its brightness does not depend on the sun. Give it about two thirds of the light a sheet of white paper would get there, strongest where it is thick. In the evening the tub's own lamps light the froth from below.
 
 ## Traps
 - Foam that follows a round noise looks like clouds. Lace comes from the thin line where a noise crosses its middle.
@@ -42,6 +42,7 @@ Water in a pale tub is only **slightly** green-blue: take out red at 0.62 per me
 **Then it foamed but did not boil.** The bubbles were part of a picture and lay flat, and the drops were too few and too fine to see from a chair. Bubbles and splashes are now real shapes that stand on the moving water.
 
 **The froth on a phone was made of little squares, in one flat grey.** Sharper bubbles made it worse, because the fault was not in the water at all: the step that joins several pictures into one glued old froth to new. When a pattern lines up with the screen and not with the thing, look at how the picture is put together. Then the froth got a body: cooler where it is thin, white where it is heaped, grey in the hollows, darker inside each bubble ring.
+**Then it was soft and grey.** Whiter paint did not help, because the tub lies under a roof and white paint in the shade is grey. What helped was light from within the froth.
 One line of that repair did nothing at first: a value changed outside a shader function is left out, with no more than a warning in the console. The picture looked a little better, so it passed. Read the console after every change to a shader, and turn a repair off once to see that it does something.
 
 ## Adapting to your tool

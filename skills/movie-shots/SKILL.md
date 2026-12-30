@@ -9,11 +9,29 @@ description: How to write a scene with cast, acting, events and film camera angl
 
 A scene is one small data file. You say who, where, what happens and the kind of shot. The camera position is worked out. Keep a full guide of every word the scene file accepts, printed by one help command.
 
+## The maker's own scene, no presets
+Someone who asks for a film tool wants **their** scene. Do not ship ready-made scenes, and do not turn an example they give into one. Give them people to put down, plain lines for what those people do, and their own camera views. An AI writes the same lines, nothing else.
+
 ## Steps
 1. If the place does not exist, build it first (new-world).
-2. Write the scene: place, time, mood, cast, events, shots. Start from a copy of a working example scene, such as a fire in a cabin.
-3. Run your scene checker, then render one picture per shot, and **look at the pictures**.
-4. Share a link or the clip.
+2. Put the people where the scene starts and give them names.
+3. Write what happens as lines, in order (below), and choose the shots.
+4. Run your scene checker, then render one picture per shot, and **look at the pictures**.
+5. Share a link or the clip.
+
+For a person at a screen: a list of lines with three choices each (who, does what, to whom), a button "use the view I have now as a shot", and a button that copies everything an AI needs to know (who is there, which words exist, the format) with a box to paste its answer. When the answer is wrong, say in plain words which line and why, so it can be pasted back to the AI.
+
+## Lines: what happens, in order
+`{"who": "Man 1", "do": "shake hands with", "to": "Man 2"}`
+- Lines follow each other. Nobody works out seconds or positions: the walk takes as long as it takes, and a path finder goes round walls and trees.
+- A shot says which lines it shows, so when a line gets longer the cut moves with it.
+- What someone holds stays in the hand until it is put away or handed over. Who is held by the shoulder walks along, side by side, 50 cm apart.
+
+## Hands that really touch
+A recorded movement never meets the other person. After it is played, bend the arm to the target: upper arm, forearm, then hand (two-bone inverse kinematics), blended in and out over about a third of a second.
+- Both hands of a handshake aim for one point halfway between the two people.
+- Not every body has finger bones. Work the palm out from wrist and forearm, never ask for a finger.
+- At arm's length an aimed arm goes through the other person. Shorten the reach to the space there is, and lower the arm before the next touch.
 
 ## Choosing shots
 Keep a fixed vocabulary of shot sizes, angles, sides and moves.
@@ -37,12 +55,15 @@ Keep a list of actions: stand, look, walk, run, sit, talk, wave, point and more.
 
 ## Rules
 - On-screen controls (buttons, joysticks, a crosshair or lock dot) never appear in a clip.
-- Decide up front how scenes are written. The reference build allowed scenes only through talking to an AI, with no editor on the page.
+- While filming, show the picture in the shape of the film. What you see is what is saved.
+- Hide the people that were put down while their doubles act. Afterwards they come back, and so does the maker's own place in the world.
 
 ## Biggest problem found, and the fix
 **The camera did not know there was ground between it and the actor.** In a snowy walking scene the low full shot of the traveller lost both legs behind a snowbank, and the shot "over the shoulder" showed a hat and no shoulder. Now the camera is lifted until the feet are free, and shoulder shots stand further back with a lens of 35 mm or wider.
 The price: on hilly ground a "low" shot can end up high. In that shot "front left" needed 168 cm of lift, "left" only 38. So when a low shot looks down on someone, try another side first, and stay on the same side of the walking line.
-Still open: trees and branches between the camera and the actor are not avoided. Only your eyes catch that.
+**Two people who stand close hid each other.** "Front" of one is the back of the other, so in a handshake only one man was visible. Swing the camera to at least 48 degrees off the line between them.
+**The first picture after a cut was nearly black**, because the light around a new place takes a few frames to settle and the exposure was set only once. Measure it again with every frame drawn.
+Still open: faces are blank, fingers do not close around things, and trees and branches between the camera and the actor are not avoided. Only your eyes catch that.
 
 ## Adapting to your tool
 - **three.js / WebGL / WebGPU** (the reference build): a JSON scene file; shot words resolve to a camera position, lens and move over the cast's bounding box, then frames are rendered and encoded.

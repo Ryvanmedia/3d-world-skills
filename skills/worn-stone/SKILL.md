@@ -22,6 +22,9 @@ Write one builder that fills a flat field with stones fitted by eye (Voronoi cel
 | How far the outer edge jumps in and out | 0.16 | 0 | 0 |
 | How much each one leans (slope) | 0.05 | 0.035 | 0.14 |
 | How far feet wore the middle down | 0.016 | 0.014 | 0.02 |
+| Holes wider than twice this get a small stone | off: earth and moss | 0.027 (phone 0.042) | 0.03 (phone 0.046) |
+
+**No open holes.** Do last what a mason does last: look for every gap that is left, cut a small stone to its shape and push it in. Between the slabs on top of a wall leave gaps from 1 to 9 cm, no two alike, packed with small stones on a bed of earth. An empty notch in a wall top shows the sky, and the wall looks like loose blocks.
 
 What wears in what order: corners go first (a nick, not a round), then the edge bulges in and out by 2 to 3.5 cm, then the shoulder rounds off (2 to 4 cm), last the middle gets a hollow.
 
@@ -38,13 +41,14 @@ Walls lie in **beds**: flat stones in rough rows, about twice as wide as high, a
 ## The surface
 1. **Cracks in patches.** One crack picture lies on twice, at two sizes, and only where a slow noise says the stone was weak. Whole stretches have none. A crack is dark **and** has a slope to each side.
 2. **Grey first.** Old stone loses 45% of its colour and goes dark where water lingers.
-3. **Lichen**: pale round crusts, now and then an orange one, on what sees the sky.
+3. **Lichen**: pale round crusts on what sees the sky. Ochre only as a hint, on a few. Real lichen can be bright orange, but over whole stones it reads as rust.
 4. **Moss on a few stones only.** Roll the dice per stone: 28% have any on a road, 9% on a wall, 30% just above water. Six in ten of those have a little, four are covered. Store that share on the corners of the stone. It starts at the foot of each stone, creeps over the edge, goes further in shade and on what lies flat, and never reaches the middle where people walk. Store on every corner how close to the foot it is; the material reads that.
 5. **Between the stones**: dark earth, grit and moss, 2.6 cm below the crowns. Never pale mortar.
 
 Moss runs from (0.026, 0.032, 0.012) to (0.1, 0.108, 0.04) in linear colour. Brighter is paint.
 
 ## Traps
+- **Small stones cost as much as big ones** if they get the same rounding. Give them one shoulder and 5 to 7 sides. The first try had 290,000 extra triangles on a phone and made the view 6% slower; a quarter of that looks the same.
 - Age stone outdoors only. Indoors nothing is rained on. And do not wear everything: a new house has clean stone.
 - **Fur on the sides.** The side of a stone must not borrow its picture from the top, or it is combed into streaks. Give it a strip of its own, wound once round the stone, and keep the light on the shoulder smooth across the seam.
 - A crack picture used a second time, turned by 90 degrees, needs its slopes turned back as well, or its cracks stand up like veins.
